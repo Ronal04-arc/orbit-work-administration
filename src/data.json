@@ -1,0 +1,108 @@
+{
+    "lists": [
+      {
+        "id": "1",
+        "name": "Lista 1",
+        "tasks": [
+          { 
+            "id": "101",
+            "title": "Tarea 1",
+            "description": "Descripción de la tarea 1",
+            "dueDate": "2021-12-31",
+            "fondo": "#f0f0f0",
+            "comments": [
+              { "id": "1", "text": "Comentario 1" },
+              { "id": "2", "text": "Comentario 2" }
+            ],
+            "checklists": [
+              {
+                "id": "1",
+                "name": "Checklist 1",
+                "items": [
+                  { "id": "1", "text": "Tarea 1", "checked": true },
+                  { "id": "2", "text": "Tarea 2", "checked": false }
+                ]
+              },
+              {
+                "id": "2",
+                "name": "Checklist 2",
+                "items": [
+                  { "id": "1", "text": "Tarea 3", "checked": false },
+                  { "id": "2", "text": "Tarea 4", "checked": true }
+                ]
+              }
+            ]
+          },
+
+          {
+            "id": "102",
+            "title": "Tarea 2",
+            "description": "Descripción de la tarea 2",
+            "dueDate": "2021-12-31",
+            "fondo": "blue",
+            "comments": [
+              { "id": "1", "text": "Comentario 1" },
+              { "id": "2", "text": "Comentario 2" }
+            ],
+            "checklists": [
+              {
+                "id": "1",
+                "name": "Checklist 1",
+                "items": [
+                  { "id": "1", "text": "Tarea 1", "checked": true },
+                  { "id": "2", "text": "Tarea 2", "checked": false }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "name": "Lista 2",
+        "tasks": [
+          {
+            "id": "201",
+            "title": "Tarea 3",
+            "description": "Descripción de la tarea 3",
+            "dueDate": "2021-12-31",
+            "fondo": "red",
+            "comments": [
+              { "id": "1", "text": "Comentario 1" },
+              { "id": "2", "text": "Comentario 2" }
+            ],
+            "checklists": [
+              {
+                "id": "4",
+                "name": "Checklist 3",
+                "items": [
+                  { "id": "1", "text": "Tarea 1", "checked": true }
+                ]
+              }
+            ]
+          },
+          { 
+            "id": "202",
+            "title": "Tarea 4",
+            "description": "Descripción de la tarea 4",
+            "dueDate": "2021-12-31",
+            "fondo": "red",
+            "comments": [
+              { "id": "1", "text": "Comentario 1" },
+              { "id": "2", "text": "Comentario 2" }
+            ],
+            "checklists": [
+              {
+                "id": "1",
+                "name": "Checklist 5",
+                "items": [
+                  { "id": "1", "text": "Tarea 1", "checked": true }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+}
+  

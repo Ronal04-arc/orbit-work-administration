@@ -1,0 +1,210 @@
+.task-wrapper{
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: auto;
+    display: flex;
+    box-sizing: border-box;
+    justify-content: center;
+    width: 100dvw;
+    height: 100dvh;
+    overflow-y: auto;
+    background: rgba(0,0,0,.5);
+}
+
+.task-overlay{
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+}
+
+.task-content{
+    position: absolute;
+    z-index: 2;
+    width: 30%;
+    height: auto;
+    box-shadow: 0 1px 0 rgba(9,30,66,.25);
+    color: #fff;
+}
+
+
+.task-container{
+    width: 100%;
+    min-height: 40rem;
+    border-radius: 10px;
+    background-color: #101204;
+    display: flex;
+    flex-direction: column;
+    padding: 1.2rem;
+    gap: 1.5rem;
+    margin: 4.5rem 0rem;
+}
+
+.task-section{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    width: 100%;
+}
+
+.task-description{
+    border: 2px solid #0079bf;
+}
+
+.task-controls{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+
+    .task-button{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: .5rem;
+    }
+}
+
+
+.task-galeria{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    flex-direction: row;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    
+    .gallery-item{
+        width: 30%;
+        height: calc(3rem + 3vw);
+        display: flex;
+        flex-direction: column;
+        gap: .5rem;
+        cursor: pointer;
+
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+    }
+
+}
+
+.checklist-header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    .checklist-delete{
+        width: 2.5rem;
+        height: 2.5rem;
+        justify-content: center;
+    }
+}
+
+.checklist-charge{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+
+    span{
+        font-size: .8rem;
+    }
+
+    .checklist-charge-base{
+        border-radius: 20px;
+        overflow: hidden;
+        width: 100%;
+        height: .6rem;
+        display: flex;
+        flex-direction: row;
+        background: #ccc;
+    }
+
+    .checklist-charge-load{
+        width: 25%;
+        height: 100%;
+        background: #0079bf;
+        transition: width .5s;
+    }
+}
+
+.checklist-list{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.checklist-btn{
+    width: 6rem;
+}
+
+.list-child-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+
+    .list-child-div{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 1rem;
+        width: 100%;
+
+        .list-child-span{        
+            width: 20px;
+            height: 20px;
+            min-width: 20px;
+            min-height: 20px;
+            border: 2px solid #0079bf;
+            background: #fff;
+            border-radius: 20%;
+            display: flex;
+            gap: .5rem;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            
+            &:hover{
+                background: #0079bf;
+                color: #fff;
+            }
+    
+            i{
+                font-size: 1rem;
+                color: #0079bf;
+            }
+
+          
+        }
+    }
+    .list-child-delete{
+        justify-content: center;
+        min-height: 2rem;
+        min-width: 2rem;
+        width: 2rem;
+        height: 2rem;
+        font-size: 12px;
+    }
+}
+
+.list-child-text{
+    width: 100%;
+    height: 100%;
+    word-break: break-word;
+}
+
+.line{
+    text-decoration:line-through #0079bf 4px;
+}

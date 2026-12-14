@@ -1,0 +1,110 @@
+.container-task{
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    border-radius: 15px;
+    background: #101204;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .5rem;
+    box-shadow: 0px 7px 7px 5px rgb(49 49 49 / 25%);
+
+    .container-task-body{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: .5rem;
+    }
+
+    .container-task-header{
+        width: 100%;
+        height: 2.5rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+
+        .container-task-title{
+            height: 100%;
+            min-height: 100%;
+            width: 100%;
+            color: #fff;
+            font-size: 1rem;
+            font-weight: 600;
+            background: none;
+            border: none;
+            border-radius: 10px;
+            padding: .5rem;
+            box-shadow: none;
+            overflow-wrap: break-word;
+            transition: 0.3s all;
+
+            &:focus{
+                box-shadow: inset 0 0 0 2px #0079bf;
+                background: #5a5a5a;
+            }
+        }
+
+
+        .container-task-menu{
+            width: 30px;
+            height: 30px;
+            font-size: 1.1rem;
+            justify-content: center;
+        }
+
+    }
+
+    .container-task-content{
+        min-height: 1rem;
+        overflow-y: auto;
+        max-height: 45rem;
+    }    
+
+    .container-task-list{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: .7rem;
+        
+        .task{
+            width: 100%;
+            min-height: 3rem;
+
+            .btn{
+                overflow-wrap: anywhere;
+                min-height: 3.5rem;
+
+                &:hover{
+
+                    transform: rotate(1deg);
+                }
+                
+            }
+        }
+    }
+
+    .container-task-add{
+        min-height: 2.5rem;
+        width: 100%;
+        display: flex;
+        align-items: center;
+
+        .container-task-add-button{
+            font-size: 14px;
+            background: none;
+            
+            &:hover{
+                background: #4b4b4b;
+            }
+        }
+    }
+}
+.card-task-button {
+    min-height: 2.8rem;
+    height: auto;
+    text-align: left;
+    line-height: 1.4;
+}

@@ -1,0 +1,117 @@
+.card-colors{
+    position: absolute;
+    top: 22%;
+    left: 50%;
+}
+.background-card{
+    background-color: #161616;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 13dvw;
+    padding: .5rem .5rem;
+    min-height: 10dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0px 0px 10px 0px #000000;
+    z-index: 100;
+}
+
+.div-color-picker {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 15rem;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.color-picker {
+    display: inline-block;
+    width: 100%;
+    height: 10rem;
+    cursor: pointer;
+    position: relative;
+    z-index: 10;
+    border-radius: 10px;
+    background: #ff0000;
+}
+
+.color-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+}
+
+.save-color {
+    border-radius: 5px;
+    height: 30px;
+    width: 40px;
+    border: 2px solid transparent;
+}
+
+.selected-border{
+    border: 2px solid  #ffffff;
+    box-shadow: 0px 0px 2px 2px #4d6e88;
+
+}
+
+
+.btn-save-color{
+    height: 2rem;
+    width:60%;
+    justify-content: center;
+}
+.container-background-upload{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pred-colors-div{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: .4rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.btn-save-changes-background{
+    width: 100%;
+    height: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap : .5rem;
+}
+
+.background-header{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    gap: .5rem;
+    padding: .5rem;
+}
+
+.background-header h3{
+    color: #ffffff;
+}
+
+.background-btn-close{
+    height: 30px;
+    width: 30px;
+    border-radius: 5px;
+    background: none;
+
+    &:hover{
+        background: #22272B;
+    }
+}
